@@ -1,2 +1,27 @@
-# nexora-image-pack-preview
-Offline image preparation demo for designers and store owners. Try one image, then explore the full NEXORA Image Pack.
+# NEXORA Image Pack — preview edition
+
+Prepare clean product and project images without sending your files to a server.
+
+**[Get the complete Image Pack on Gumroad](https://nexora00.gumroad.com/l/image-pack)**
+
+## Try it locally
+
+Download [`index.html`](./index.html) (open the file in GitHub, select **Download raw file**) and open it in a recent desktop browser. It accepts one static JPEG, PNG, or WebP image up to 10 MB, previews a 640px longest-side image, and exports a single JPEG. It never upscales; transparent pixels become white on JPEG export.
+
+This preview is independently written for demonstration, not the paid product source code.
+
+| Preview | Full Image Pack |
+|---|---|
+| One image, one output | Up to 20 images, up to four variants each |
+| Fixed JPEG size | JPG, PNG and WebP presets |
+| Single file | Organized ZIP with consistent naming |
+| English interface | Arabic and English |
+| Runs locally | Runs locally |
+
+The paid edition is available on [NEXORA Digital](https://nexora00.gumroad.com/).
+
+**ماذا تفيدني؟** جهّز صورة للويب من جهازك مباشرة. للتجهيز الجماعي، المقاسات المتعددة والتسمية المنظمة داخل ZIP، انتقل إلى النسخة الكاملة من الرابط أعلاه.
+
+No account, tracking or server upload is needed for the local preview. This is not an endorsement by GitHub.
+
+You may download and run this preview for your own use. The full paid product's source is not included.
