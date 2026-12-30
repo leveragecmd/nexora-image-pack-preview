@@ -2,7 +2,7 @@
 
 Prepare clean product and project images without sending your files to a server.
 
-**[Get the complete Image Pack on Gumroad](https://nexora00.gumroad.com/l/image-pack)**
+**[Get the complete Image Pack on Gumroad](https://nexora00.gumroad.com/l/image-pack?utm_source=github&utm_medium=referral&utm_campaign=image_pack_preview)**
 
 ## Try it locally
 
@@ -18,10 +18,10 @@ This preview is independently written for demonstration, not the paid product so
 | English interface | Arabic and English |
 | Runs locally | Runs locally |
 
-The paid edition is available on [NEXORA Digital](https://nexora00.gumroad.com/).
+The paid edition supports repeatable client deliveries: prepare a web version and a lightweight preview for each input, using consistent names and a single ZIP. [View the complete edition](https://nexora00.gumroad.com/l/image-pack?utm_source=github&utm_medium=referral&utm_campaign=image_pack_preview).
 
 **ماذا تفيدني؟** جهّز صورة للويب من جهازك مباشرة. للتجهيز الجماعي، المقاسات المتعددة والتسمية المنظمة داخل ZIP، انتقل إلى النسخة الكاملة من الرابط أعلاه.
 
-No account, tracking or server upload is needed for the local preview. This is not an endorsement by GitHub.
+No account or server upload is needed to run the local preview; the external Gumroad product link includes campaign measurement parameters. This is not an endorsement by GitHub.
 
 You may download and run this preview for your own use. The full paid product's source is not included.
